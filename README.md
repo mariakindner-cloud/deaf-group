@@ -1,0 +1,2 @@
+# deaf-group
+freind deaf
